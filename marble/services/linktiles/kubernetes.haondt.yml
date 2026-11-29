@@ -38,7 +38,7 @@ components:
           LT_AUTH_PROXY_LOGOUT_URL: https://auth.haondt.dev/logout
 
   redis:
-    image: docker.io/library/redis:latest@sha256:de1068af6f552240dfab67bcc9bfef99bfc60f776bb4580ef077ea4c8c97e848
+    image: docker.io/library/redis:latest@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed
     talos: +!
     networking:
       ports:
