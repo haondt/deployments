@@ -120,7 +120,7 @@ components:
             mode: '0777'
 
   redis-insight:
-    image: docker.io/redis/redisinsight:latest@sha256:b5e19ee240abef6edb435871b90ff8a210995422e8e018ab61c0339d318a1f84
+    image: docker.io/redis/redisinsight:latest@sha256:2c4684628233e6f3aee1d8279b54cd19f420afb64b8ce6d9cc477919c234373d
     talos: +!
     networking:
       ports:
