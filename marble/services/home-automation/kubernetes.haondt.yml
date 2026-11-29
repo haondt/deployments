@@ -10,7 +10,7 @@ components:
         src.file: mosquitto.conf
         dest.file: /mosquitto/config/mosquitto.conf
   mqtt-explorer:
-    image: ghcr.io/thomasnordquist/mqtt-explorer:latest
+    image: ghcr.io/thomasnordquist/mqtt-explorer:latest@sha256:fa2ff4300d867f1f3e131af6b6ccff54bc9d2905815e28e3aa5de6de5240f0fc
     talos: +!
     networking:
       ports:
@@ -30,7 +30,7 @@ components:
           MQTT_EXPLORER_SKIP_AUTH: 'true'
 
   zigbee2mqtt:
-    image: ghcr.io/koenkk/zigbee2mqtt:2.14.2@sha256:addbfb08fcef2e4477de1535636118241e10d13e898fbe4d9faba8a4d7396311
+    image: ghcr.io/koenkk/zigbee2mqtt:2.14.3@sha256:fb4a6b0f6868ad1cd6a9996479802b2420e599c3463b62bbff8c8cd9a908f43a
     talos: ^!
     networking:
       ports:
@@ -105,7 +105,7 @@ components:
           source.volumes: *node_red_charon_source
 
   redis:
-    image: docker.io/library/redis:latest@sha256:de1068af6f552240dfab67bcc9bfef99bfc60f776bb4580ef077ea4c8c97e848
+    image: docker.io/library/redis:latest@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed
     talos: +!
     networking:
       ports:

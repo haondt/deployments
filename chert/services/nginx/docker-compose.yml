@@ -2,7 +2,7 @@ services:
   nginx:
     networks:
       - nginx
-    image: docker.io/nginxproxy/nginx-proxy:latest@sha256:b353aa167070ba614ff1ed739ca3a87821d5575fcca390bb43696584ea3516c5
+    image: docker.io/nginxproxy/nginx-proxy:latest@sha256:41b5f9963d400358c6394af9bd8a4b4dca56abbfafeb4de85201db68fa229741
     x-tl: +!
     ports:
       - 443:443

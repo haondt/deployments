@@ -1,6 +1,6 @@
 components:
   primary:
-    image: lscr.io/linuxserver/tautulli:latest@sha256:529c7eabcc40554c1dc48f33f1f3cc3b1438462d73e0ec2dac8ac0b66aeeb8d4
+    image: lscr.io/linuxserver/tautulli:latest@sha256:f7b4f820aace9cad346770bbd70da6329cf3acebac75534fe61cf8fae2d2262b
     talos: +!
     networking:
       ports.http: 8181

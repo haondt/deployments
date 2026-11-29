@@ -1,6 +1,6 @@
 components:
   primary:
-    image: lscr.io/linuxserver/plex:latest@sha256:0c2f1122a4275efeea953a9882359f3809b27279d3c3022392e8e610a2eccc67
+    image: lscr.io/linuxserver/plex:latest@sha256:31e4c2de666cd130bc389133b6c63af08912559d992370e52822f8f229185aef
     talos: +!
     resources:
       requests:

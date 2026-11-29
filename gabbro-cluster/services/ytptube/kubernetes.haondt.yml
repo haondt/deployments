@@ -1,6 +1,6 @@
 components:
   primary:
-    image: ghcr.io/arabcoders/ytptube:latest@sha256:a5b648c6c20d877cf90715415b1b31565dda9399020d80f186000fdd76474f86
+    image: ghcr.io/arabcoders/ytptube:latest@sha256:2bdeaad02106ae249161b55b2a00fc30d515080e4d0648f6fb0c8e0a3c1b2db2
     talos: +!
     resources:
       limits:

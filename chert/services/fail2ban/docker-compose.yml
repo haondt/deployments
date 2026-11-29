@@ -1,6 +1,6 @@
 services:
   fail2ban:
-    image: lscr.io/linuxserver/fail2ban:latest@sha256:6a1739858eff10e3e89f8ce1348edc1b7d4b07bcbaafcc747704190fe68048b4
+    image: lscr.io/linuxserver/fail2ban:latest@sha256:a925bf1b895e4f33e2f0dad625544490c755638f6a5ec62bd2b8a77b2717f99d
     x-tl: +!
     cap_add:
       - NET_ADMIN

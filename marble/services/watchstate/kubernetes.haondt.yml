@@ -1,6 +1,6 @@
 components:
   primary:
-    image: ghcr.io/arabcoders/watchstate:latest@sha256:2433ee5fb699390d1b2f551d6f6735f5733586459510bd907addc610e247d519
+    image: ghcr.io/arabcoders/watchstate:latest@sha256:72c6d13772418b029ea03c764227156fa736e4e834d751fc2dc2dff6ed99c7b5
     talos: +!
     resources.requests.memory: 256Mi
     resources.limits.memory: 4Gi
