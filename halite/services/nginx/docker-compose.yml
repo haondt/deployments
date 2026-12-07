@@ -17,7 +17,7 @@ services:
       NO_COLOR: yes
 
   nginx-acme:
-    image: docker.io/nginxproxy/acme-companion:latest@sha256:2780723394d8e240700bf2df6ab500619b24321201283610086179c432d73604
+    image: docker.io/nginxproxy/acme-companion:latest@sha256:88bb4e5067ca846022776ec597a1a395b246654cc126a31781eb9b357af10344
     x-tl: +!
     networks:
       - nginx
