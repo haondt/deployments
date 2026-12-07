@@ -98,6 +98,7 @@ components:
             - raw: |-
                 backend:
                   path: home-automation-node-red
+                unlock: true
           source.volumes: &node_red_charon_source
             node-red-data: [/]
         - overlays: [default-hzsb]

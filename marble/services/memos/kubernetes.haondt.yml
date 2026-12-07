@@ -25,6 +25,7 @@ components:
             - raw: |-
                 backend:
                   path: memos
+                unlock: true
           source.volumes: &charon_source
             data: [/]
         - overlays: [default-hzsb]
