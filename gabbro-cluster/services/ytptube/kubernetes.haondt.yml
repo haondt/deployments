@@ -11,6 +11,12 @@ components:
       gateway.http_routes:
         - port: http
           host: "ytptube.{{ haondt__default_host }}"
+      gluetun:
+        protonvpn:
+          server_countries: ["United States"]
+        wireguard.private_key: "{{ gluetun__wireguard__private_key }}"
+        dns.upstream_resolvers: [cloudflare,quad9,google]
+        firewall.input_ports: [http]
     observability.probes.hc:
       http_get:
         port: http
