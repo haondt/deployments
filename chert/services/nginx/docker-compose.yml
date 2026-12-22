@@ -45,7 +45,7 @@ services:
   nginx-acme:
     networks:
       - nginx
-    image: docker.io/nginxproxy/acme-companion:latest@sha256:2b199a3b9c36d26ff3bc54463b5f2f75bbfad3a92fdff603e144d6c1d64c5453
+    image: docker.io/nginxproxy/acme-companion:latest@sha256:71343a9bd99e4285473c7cab747fd6b401d3867dd862d96b171984ecf07864d3
     x-tl: +!
     volumes_from:
       - nginx
