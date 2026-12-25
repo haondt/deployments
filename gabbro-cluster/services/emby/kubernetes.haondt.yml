@@ -1,6 +1,6 @@
 components:
   primary:
-    image: lscr.io/linuxserver/emby:latest@sha256:2b6590ed1919245e952055e99f9b1eb278abd434f935fd88fc9d78f3743dc49c
+    image: lscr.io/linuxserver/emby:latest@sha256:c4a09b0defcf0cab1a08021d22dbb64004f6b4140b131604ab56c7f5b2cdd6db
     talos: +!
     resources:
       requests:
