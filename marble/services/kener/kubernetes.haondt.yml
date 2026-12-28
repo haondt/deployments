@@ -1,6 +1,6 @@
 components:
   primary:
-    image: ghcr.io/rajnandan1/kener:latest@sha256:44f6201499a8f30041e0ac3b67b08b39a99cfe3669ce3780a9f247a61d844e88
+    image: ghcr.io/rajnandan1/kener:latest@sha256:1547cab554bda8773d1ceeec6efad32cb50f7300805245c4323e6b5721b0573b
     talos: +!
     networking:
       ports:
