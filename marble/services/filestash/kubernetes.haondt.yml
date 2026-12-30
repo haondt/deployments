@@ -1,6 +1,6 @@
 components:
   primary:
-    image: docker.io/machines/filestash:latest@sha256:8fe170ce7e7de06abf551a25707c874a296705d3a9540e4088beff5087a4720e
+    image: docker.io/machines/filestash:latest@sha256:59d1e489ae915e771aecb1c36a919a098c234b0f056e0552af8649c134c71530
     talos: +!
     networking:
       ports:
