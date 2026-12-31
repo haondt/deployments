@@ -1,6 +1,6 @@
 components:
   primary:
-    image: registry.gitlab.com/haondt/cicd/registry/nye2026:main-f6768438
+    image: registry.gitlab.com/haondt/cicd/registry/nye2026:main-7f9168e2
     talos: x
     networking:
       ports.http: 8000
