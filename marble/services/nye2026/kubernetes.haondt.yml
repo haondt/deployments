@@ -1,0 +1,13 @@
+components:
+  primary:
+    image: registry.gitlab.com/haondt/cicd/registry/nye2026:main-f6768438
+    talos: x
+    networking:
+      ports.http: 8000
+      gateway.http_routes:
+        - port: http
+          host: "nye2026.{{ haondt__default_host }}"
+    volumes:
+      data:
+        src.pvc.size: 64Mi
+        dest.dir: /app/data
